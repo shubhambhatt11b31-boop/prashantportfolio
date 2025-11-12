@@ -1,0 +1,259 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Prashant Rawat - E-Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      background: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background: #222;
+      color: #fff;
+      padding: 1rem;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+    }
+    section {
+      padding: 2rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      border-bottom: 2px solid #222;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+    img, video {
+      max-width: 100%;
+      border-radius: 10px;
+      margin: 10px 0;
+    }
+    footer {
+      text-align: center;
+      background: #222;
+      color: #fff;
+      padding: 1rem;
+      margin-top: 20px;
+    }
+    .about-photo {
+      float: left;
+      width: 150px;
+      height: 200px;
+      object-fit: cover;
+      margin-right: 20px;
+      border-radius: 6px;
+      border: 2px solid #333;
+    }
+    ul { list-style-type: square; margin-left: 20px; }
+
+    .project {
+      background: #fff;
+      padding: 16px;
+      margin-bottom: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+    .project h3 {
+      margin-top: 0;
+      color: #004080;
+    }
+    .tech {
+      margin: 8px 0 0 0;
+      font-style: italic;
+    }
+    .links {
+      margin-top: 10px;
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .links a {
+      text-decoration: none;
+      font-weight: 600;
+      padding: 8px 12px;
+      border-radius: 8px;
+      border: 1px solid #004080;
+      color: #004080;
+      background: #f0f6ff;
+    }
+    .links a:hover {
+      background: #e6f0ff;
+    }
+    .clear { clear: both; }
+
+    #contact a {
+      color: #004080;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    #contact a:hover {
+      text-decoration: underline;
+      color: #00264d;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Prashant Rawat</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#video">Videos</a>
+      <a href="#summary">Profile Summary</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills & Strengths</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <img src="profile.jpg" alt="Prashant Rawat" class="about-photo" />
+    <p>
+      I’m <b>Prashant Rawat</b>, currently pursuing <b>B.Tech in Computer Science and Engineering</b>.
+      I am passionate about coding, technology, and learning new tools that improve problem-solving.
+      I have been working on projects related to <b>web development, C programming, and databases</b>,
+      and I am excited to keep building my portfolio. In the future, I aim to specialize in <b>AI/ML</b>
+      and contribute to impactful tech solutions.
+    </p>
+    <div class="clear"></div>
+  </section>
+
+  <!-- Video - Self Introduction -->
+  <section id="video">
+    <h2>Video - Self Introduction</h2>
+    <video controls>
+      <source src="video.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </section>
+
+  <!-- Video 1 - SWOC Analysis -->
+  <section id="video1">
+    <h2>Video 1 - SWOC Analysis</h2>
+    <video controls>
+      <source src="video1.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </section>
+
+  <!-- Video 2 - Globalisation -->
+  <section id="video2">
+    <h2>Video 2 - Globalisation</h2>
+    <video controls>
+      <source src="video2.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </section>
+
+  <!-- Profile Summary -->
+  <section id="summary">
+    <h2>Profile Summary</h2>
+    <p>
+      I am a <b>CSE student</b> with a growing interest in coding, software development, and new technologies.
+      Currently learning <b>C, C++, and Python</b>, while also exploring <b>web development</b>.
+      I enjoy working on projects that enhance my practical knowledge and prepare me for a career in
+      <b>software engineering</b>.
+    </p>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project">
+      <h3>🚌 Bus Seat Reservation Management System</h3>
+      <p>
+        A simple and user-friendly C-based console application designed to manage bus seat reservations efficiently.
+        It allows users to <b>book, cancel, and view seat availability</b> for different routes. The system also includes
+        an <b>admin panel</b> for route and schedule management, making travel bookings organized and automated.
+      </p>
+      <p class="tech"><b>Technologies Used:</b> C Programming, File Handling</p>
+      <ul>
+        <li>Seat booking and cancellation system</li>
+        <li>Live seat availability tracking</li>
+        <li>Admin control for route and schedule updates</li>
+      </ul>
+      <div class="links">
+        <a href="Project-Based-Learning.pptx" target="_blank" rel="noopener noreferrer">📑 View PPT</a>
+        <a href="github-or-drive-link-1" target="_blank" rel="noopener noreferrer">🔗 GitHub/Drive Link</a>
+      </div>
+    </div>
+
+    <div class="project">
+      <h3>🚗 Parking Management System</h3>
+      <p>
+        A C-based project developed to streamline parking operations. It helps manage vehicle entries and exits,
+        tracks available slots, and generates bills for parked vehicles — ensuring efficient space utilization.
+      </p>
+      <p class="tech"><b>Technologies Used:</b> C Programming, File Handling</p>
+      <ul>
+        <li>Vehicle entry/exit tracking</li>
+        <li>Slot availability management</li>
+        <li>Automated billing system</li>
+      </ul>
+      <div class="links">
+        <a href="ppt-link-2" target="_blank" rel="noopener noreferrer">📑 View PPT</a>
+        <a href="github-or-drive-link-2" target="_blank" rel="noopener noreferrer">🔗 GitHub/Drive Link</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills & Strengths -->
+  <section id="skills">
+    <h2>Skills & Strengths</h2>
+    <h3>Technical Skills:</h3>
+    <ul>
+      <li><b>Programming Languages:</b> C, C++, Python</li>
+      <li><b>Core Concepts:</b> Data Structures & Algorithms, Object-Oriented Programming, Database Management</li>
+      <li><b>Development:</b> Basic Web Development (HTML, CSS, JavaScript)</li>
+      <li><b>Tools & Platforms:</b> Git/GitHub, MS Office, Presentation Tools</li>
+    </ul>
+    <h3>Strengths:</h3>
+    <ul>
+      <li>Strong problem-solving and analytical thinking</li>
+      <li>Quick learner with curiosity for new technologies</li>
+      <li>Effective communication and presentation skills</li>
+      <li>Teamwork and leadership qualities, enhanced through active participation in sports like cricket and basketball</li>
+      <li>Discipline, perseverance, and adaptability in both academics and extracurriculars</li>
+    </ul>
+  </section>
+
+  <!-- Achievements -->
+  <section id="achievements">
+    <h2>Achievements</h2>
+    <ul>
+      <li>[Achievement 1 – Add details here]</li>
+      <li>[Achievement 2 – Add details here]</li>
+    </ul>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: yourname@email.com</p>
+    <p>LinkedIn: 
+      <a href="https://www.linkedin.com/in/shubham-bhatt-589223316?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" 
+         target="_blank" rel="noopener noreferrer">
+         Visit My LinkedIn Profile
+      </a>
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2025 Prashant Rawat</p>
+  </footer>
+</body>
+</html>
